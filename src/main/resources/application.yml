@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/hibernate_mapping_testing?createDatabaseIfNotExist=true
+    username: root
+    password: Yasith@1.
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
